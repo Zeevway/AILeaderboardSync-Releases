@@ -96,31 +96,31 @@
         "model_name": "Gemini Omni 1.2 Flash",
         "organization": "google",
         "license": "Proprietary",
-        "rating": 1503.0116708468217,
-        "rating_lower": 1491.1712056956603,
-        "rating_upper": 1514.8521359979836,
-        "variance": 36.49567040537513,
-        "vote_count": 2666,
+        "rating": 1510.3260254876639,
+        "rating_lower": 1504.0036583703534,
+        "rating_upper": 1516.6483926049743,
+        "variance": 10.40550682222996,
+        "vote_count": 69629,
         "rank": 1,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 1,
       "row": {
-        "model_name": "Dreamina Seedance 2.5 (720p)",
-        "organization": "bytedance",
+        "model_name": "kling-4.0-20261103",
+        "organization": "kling",
         "license": "Proprietary",
-        "rating": 1494.0515363983773,
-        "rating_lower": 1486.0055558344493,
-        "rating_upper": 1502.0975169623048,
-        "variance": 16.85240067818878,
-        "vote_count": 42724,
+        "rating": 1497.8472935769187,
+        "rating_lower": 1478.0383270498837,
+        "rating_upper": 1517.6562601039534,
+        "variance": 102.14743231278042,
+        "vote_count": 1380,
         "rank": 2,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
@@ -130,818 +130,835 @@
         "model_name": "MiniMax H3",
         "organization": "minimax",
         "license": "minimax-h3-community-license-agreement",
-        "rating": 1493.3610169919234,
-        "rating_lower": 1487.7504339003603,
-        "rating_upper": 1498.971600083487,
-        "variance": 8.194450102591121,
-        "vote_count": 121481,
+        "rating": 1495.4272085928555,
+        "rating_lower": 1490.1333133840676,
+        "rating_upper": 1500.7211038016435,
+        "variance": 7.295490538816527,
+        "vote_count": 152480,
         "rank": 3,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 3,
       "row": {
-        "model_name": "Gemini Omni 1.1 Flash",
-        "organization": "google",
+        "model_name": "Dreamina Seedance 2.5 (720p)",
+        "organization": "bytedance",
         "license": "Proprietary",
-        "rating": 1487.0295286059768,
-        "rating_lower": 1476.0000485799346,
-        "rating_upper": 1498.0590086320185,
-        "variance": 31.667508444846142,
-        "vote_count": 3725,
+        "rating": 1495.14078947572,
+        "rating_lower": 1488.1455622854387,
+        "rating_upper": 1502.1360166660013,
+        "variance": 12.738182479021969,
+        "vote_count": 53624,
         "rank": 4,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 4,
       "row": {
-        "model_name": "Wan 3.0",
-        "organization": "alibaba",
+        "model_name": "Gemini Omni 1.1 Flash",
+        "organization": "google",
         "license": "Proprietary",
-        "rating": 1481.8423928152406,
-        "rating_lower": 1471.0191014496872,
-        "rating_upper": 1492.6656841807944,
-        "variance": 30.494570279553212,
-        "vote_count": 3437,
+        "rating": 1487.6998361352007,
+        "rating_lower": 1476.6477341448249,
+        "rating_upper": 1498.7519381255763,
+        "variance": 31.797544658722483,
+        "vote_count": 3721,
         "rank": 5,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 5,
       "row": {
-        "model_name": "Dreamina Seedance 2.0 (720p)",
-        "organization": "bytedance",
+        "model_name": "Wan 3.0",
+        "organization": "alibaba",
         "license": "Proprietary",
-        "rating": 1479.963300567414,
-        "rating_lower": 1472.9357938879093,
-        "rating_upper": 1486.9908072469193,
-        "variance": 12.85601445587445,
-        "vote_count": 148231,
+        "rating": 1482.7364392864492,
+        "rating_lower": 1471.9364154024283,
+        "rating_upper": 1493.5364631704704,
+        "variance": 30.3635991793214,
+        "vote_count": 3440,
         "rank": 6,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 6,
       "row": {
-        "model_name": "SkyReels V4",
-        "organization": "skyreel",
+        "model_name": "Dreamina Seedance 2.0 (720p)",
+        "organization": "bytedance",
         "license": "Proprietary",
-        "rating": 1475.3285478610128,
-        "rating_lower": 1459.7068802728318,
-        "rating_upper": 1490.9502154491943,
-        "variance": 63.527037416358084,
-        "vote_count": 1542,
+        "rating": 1478.8818982543787,
+        "rating_lower": 1472.1666681932688,
+        "rating_upper": 1485.5971283154886,
+        "variance": 11.738851534919299,
+        "vote_count": 158884,
         "rank": 7,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 7,
       "row": {
-        "model_name": "gemini-omni-flash",
-        "organization": "google",
+        "model_name": "SkyReels V4",
+        "organization": "skyreel",
         "license": "Proprietary",
-        "rating": 1462.7621542298884,
-        "rating_lower": 1457.2385180485621,
-        "rating_upper": 1468.2857904112143,
-        "variance": 7.942440121781876,
-        "vote_count": 136190,
+        "rating": 1477.4812730931371,
+        "rating_lower": 1461.7677229295848,
+        "rating_upper": 1493.1948232566892,
+        "variance": 64.27653406365411,
+        "vote_count": 1539,
         "rank": 8,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 8,
       "row": {
-        "model_name": "HiDream-O1-Video-1.0",
-        "organization": "hidream",
+        "model_name": "gemini-omni-flash",
+        "organization": "google",
         "license": "Proprietary",
-        "rating": 1457.9052226691915,
-        "rating_lower": 1449.3131066698406,
-        "rating_upper": 1466.4973386685424,
-        "variance": 19.217818227962372,
-        "vote_count": 25149,
+        "rating": 1466.1320059254017,
+        "rating_lower": 1460.723221845592,
+        "rating_upper": 1471.5407900052112,
+        "variance": 7.61558214926144,
+        "vote_count": 158868,
         "rank": 9,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 9,
       "row": {
-        "model_name": "Grok Imagine Video 1.5 (720p)",
-        "organization": "xai",
+        "model_name": "HiDream-O1-Video-1.0",
+        "organization": "hidream",
         "license": "Proprietary",
-        "rating": 1453.3295784637398,
-        "rating_lower": 1448.7433606089385,
-        "rating_upper": 1457.9157963185412,
-        "variance": 5.475366310941886,
-        "vote_count": 197120,
+        "rating": 1456.6508441368983,
+        "rating_lower": 1447.3402774278868,
+        "rating_upper": 1465.96141084591,
+        "variance": 22.566076193754697,
+        "vote_count": 29590,
         "rank": 10,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 10,
       "row": {
-        "model_name": "FLUX 3 Video (20260811)",
-        "organization": "bfl",
+        "model_name": "Grok Imagine Video 1.5 (720p)",
+        "organization": "xai",
         "license": "Proprietary",
-        "rating": 1451.4448527573222,
-        "rating_lower": 1445.59453464453,
-        "rating_upper": 1457.2951708701144,
-        "variance": 8.909693847682787,
-        "vote_count": 84298,
+        "rating": 1452.9939864822795,
+        "rating_lower": 1448.610844027894,
+        "rating_upper": 1457.377128936665,
+        "variance": 5.001208830338366,
+        "vote_count": 225027,
         "rank": 11,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 11,
       "row": {
-        "model_name": "HappyHorse 1.0",
-        "organization": "aorizon",
+        "model_name": "FLUX 3 Video (20260811)",
+        "organization": "bfl",
         "license": "Proprietary",
-        "rating": 1442.9432887331654,
-        "rating_lower": 1432.7094839142137,
-        "rating_upper": 1453.1770935521176,
-        "variance": 27.263278343168974,
-        "vote_count": 73331,
+        "rating": 1451.3953442375368,
+        "rating_lower": 1446.2623394818295,
+        "rating_upper": 1456.5283489932442,
+        "variance": 6.8587843972655484,
+        "vote_count": 102637,
         "rank": 12,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 12,
       "row": {
-        "model_name": "Wan 2.7",
-        "organization": "alibaba",
+        "model_name": "HappyHorse 1.0",
+        "organization": "aorizon",
         "license": "Proprietary",
-        "rating": 1427.0792766859313,
-        "rating_lower": 1421.3640165187599,
-        "rating_upper": 1432.7945368531023,
-        "variance": 8.503071437988948,
-        "vote_count": 108756,
+        "rating": 1443.4642848042492,
+        "rating_lower": 1433.2346795901713,
+        "rating_upper": 1453.6938900183272,
+        "variance": 27.240907092942308,
+        "vote_count": 73227,
         "rank": 13,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 13,
       "row": {
-        "model_name": "Grok Imagine Video (720p)",
-        "organization": "xai",
+        "model_name": "Wan 2.7",
+        "organization": "alibaba",
         "license": "Proprietary",
-        "rating": 1410.865611907187,
-        "rating_lower": 1406.6639106066518,
-        "rating_upper": 1415.0673132077227,
-        "variance": 4.595726426590079,
-        "vote_count": 624829,
+        "rating": 1429.1948410027294,
+        "rating_lower": 1423.3198758367025,
+        "rating_upper": 1435.0698061687563,
+        "variance": 8.984924038777804,
+        "vote_count": 115638,
         "rank": 14,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 14,
       "row": {
-        "model_name": "Veo 3.1 (Audio)",
-        "organization": "google",
+        "model_name": "Grok Imagine Video (720p)",
+        "organization": "xai",
         "license": "Proprietary",
-        "rating": 1398.5897447092802,
-        "rating_lower": 1388.1319884683976,
-        "rating_upper": 1409.0475009501629,
-        "variance": 28.469566042089358,
-        "vote_count": 25246,
+        "rating": 1409.8139423257658,
+        "rating_lower": 1405.72947643786,
+        "rating_upper": 1413.8984082136715,
+        "variance": 4.342845353331316,
+        "vote_count": 652455,
         "rank": 15,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 15,
       "row": {
-        "model_name": "Veo 3.1 (Audio, 1080p)",
+        "model_name": "Veo 3.1 (Audio)",
         "organization": "google",
         "license": "Proprietary",
-        "rating": 1388.4025353197221,
-        "rating_lower": 1379.9169012720727,
-        "rating_upper": 1396.8881693673711,
-        "variance": 18.744437608630758,
-        "vote_count": 54737,
+        "rating": 1398.78082895512,
+        "rating_lower": 1388.3176067000436,
+        "rating_upper": 1409.2440512101962,
+        "variance": 28.499334515667964,
+        "vote_count": 25241,
         "rank": 16,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 16,
       "row": {
-        "model_name": "Veo 3.1 Fast (Audio)",
+        "model_name": "Veo 3.1 (Audio, 1080p)",
         "organization": "google",
         "license": "Proprietary",
-        "rating": 1385.99064001037,
-        "rating_lower": 1377.1713212080713,
-        "rating_upper": 1394.8099588126684,
-        "variance": 20.247616274726468,
-        "vote_count": 102572,
+        "rating": 1388.5600197555877,
+        "rating_lower": 1380.0846316781754,
+        "rating_upper": 1397.0354078330001,
+        "variance": 18.69919903235213,
+        "vote_count": 54702,
         "rank": 17,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 17,
       "row": {
-        "model_name": "Grok Imagine Video (480p)",
-        "organization": "xai",
+        "model_name": "Veo 3.1 Fast (Audio)",
+        "organization": "google",
         "license": "Proprietary",
-        "rating": 1385.436901960274,
-        "rating_lower": 1377.1205904732606,
-        "rating_upper": 1393.7532134472876,
-        "variance": 18.00384696992206,
-        "vote_count": 19833,
+        "rating": 1386.1840651802422,
+        "rating_lower": 1377.3659672930135,
+        "rating_upper": 1395.002163067471,
+        "variance": 20.242010647064333,
+        "vote_count": 102494,
         "rank": 18,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 18,
       "row": {
-        "model_name": "Veo 3.1 Fast (Audio, 1080p)",
-        "organization": "google",
+        "model_name": "Grok Imagine Video (480p)",
+        "organization": "xai",
         "license": "Proprietary",
-        "rating": 1372.670866163619,
-        "rating_lower": 1363.3382216044188,
-        "rating_upper": 1382.003510722819,
-        "variance": 22.673223515807322,
-        "vote_count": 56047,
+        "rating": 1385.6519968033813,
+        "rating_lower": 1377.3379655423817,
+        "rating_upper": 1393.966028064381,
+        "variance": 17.993975475282745,
+        "vote_count": 19800,
         "rank": 19,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 19,
       "row": {
-        "model_name": "Vidu Q3 Pro",
-        "organization": "shengshu",
+        "model_name": "Veo 3.1 Fast (Audio, 1080p)",
+        "organization": "google",
         "license": "Proprietary",
-        "rating": 1363.239695340249,
-        "rating_lower": 1354.69514728498,
-        "rating_upper": 1371.784243395518,
-        "variance": 19.005618666402466,
-        "vote_count": 38498,
+        "rating": 1372.8588026447244,
+        "rating_lower": 1363.5313186672722,
+        "rating_upper": 1382.1862866221766,
+        "variance": 22.64815566444269,
+        "vote_count": 56010,
         "rank": 20,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 20,
       "row": {
-        "model_name": "Kling 3.0 Pro",
-        "organization": "kling",
+        "model_name": "Vidu Q3 Pro",
+        "organization": "shengshu",
         "license": "Proprietary",
-        "rating": 1353.34061395752,
-        "rating_lower": 1347.9621992938332,
-        "rating_upper": 1358.7190286212071,
-        "variance": 7.530301805847883,
-        "vote_count": 263258,
+        "rating": 1363.207778837194,
+        "rating_lower": 1354.669774584407,
+        "rating_upper": 1371.745783089981,
+        "variance": 18.976519083819248,
+        "vote_count": 38459,
         "rank": 21,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 21,
       "row": {
-        "model_name": "Veo 3 (Audio)",
-        "organization": "google",
+        "model_name": "Kling 3.0 Pro",
+        "organization": "kling",
         "license": "Proprietary",
-        "rating": 1331.2940548124716,
-        "rating_lower": 1319.9215248522912,
-        "rating_upper": 1342.6665847726522,
-        "variance": 33.668052615447245,
-        "vote_count": 32395,
+        "rating": 1352.779472668479,
+        "rating_lower": 1347.6422084520848,
+        "rating_upper": 1357.9167368848732,
+        "variance": 6.870172208243519,
+        "vote_count": 284635,
         "rank": 22,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 22,
       "row": {
-        "model_name": "Veo 3 Fast (Audio)",
+        "model_name": "Veo 3 (Audio)",
         "organization": "google",
         "license": "Proprietary",
-        "rating": 1327.3439369231892,
-        "rating_lower": 1317.9108218834322,
-        "rating_upper": 1336.7770519629462,
-        "variance": 23.16402791406485,
-        "vote_count": 41228,
+        "rating": 1331.376731802664,
+        "rating_lower": 1319.9957637836287,
+        "rating_upper": 1342.7576998216994,
+        "variance": 33.71803241844993,
+        "vote_count": 32395,
         "rank": 23,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 23,
       "row": {
-        "model_name": "Wan 2.5 Preview",
-        "organization": "alibaba",
+        "model_name": "Veo 3 Fast (Audio)",
+        "organization": "google",
         "license": "Proprietary",
-        "rating": 1321.8710713807982,
-        "rating_lower": 1311.5543839742318,
-        "rating_upper": 1332.187758787365,
-        "variance": 27.706671869406687,
-        "vote_count": 17048,
+        "rating": 1327.4660058162226,
+        "rating_lower": 1318.0241386034884,
+        "rating_upper": 1336.9078730289566,
+        "variance": 23.207031657518502,
+        "vote_count": 41228,
         "rank": 24,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 24,
       "row": {
-        "model_name": "Wan 2.6",
+        "model_name": "Wan 2.5 Preview",
         "organization": "alibaba",
         "license": "Proprietary",
-        "rating": 1309.1315847549258,
-        "rating_lower": 1302.5402670700491,
-        "rating_upper": 1315.7229024398023,
-        "variance": 11.309627631285355,
-        "vote_count": 141910,
+        "rating": 1321.9966140114154,
+        "rating_lower": 1311.6788798248756,
+        "rating_upper": 1332.3143481979553,
+        "variance": 27.712294654992053,
+        "vote_count": 17044,
         "rank": 25,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 25,
       "row": {
-        "model_name": "Seedance 1.5 Pro",
-        "organization": "bytedance",
+        "model_name": "Wan 2.6",
+        "organization": "alibaba",
         "license": "Proprietary",
-        "rating": 1306.6232368938809,
-        "rating_lower": 1299.2462521631744,
-        "rating_upper": 1314.0002216245875,
-        "variance": 14.166468067785999,
-        "vote_count": 253015,
+        "rating": 1309.5295958248184,
+        "rating_lower": 1302.9411787919853,
+        "rating_upper": 1316.1180128576516,
+        "variance": 11.299675728577355,
+        "vote_count": 141817,
         "rank": 26,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 26,
       "row": {
-        "model_name": "PixVerse V5.6",
-        "organization": "",
+        "model_name": "Seedance 1.5 Pro",
+        "organization": "bytedance",
         "license": "Proprietary",
-        "rating": 1299.0306224533203,
-        "rating_lower": 1291.703498091412,
-        "rating_upper": 1306.3577468152284,
-        "variance": 13.975615494211755,
-        "vote_count": 130475,
+        "rating": 1306.7036404344203,
+        "rating_lower": 1299.327504747471,
+        "rating_upper": 1314.0797761213694,
+        "variance": 14.163207315717791,
+        "vote_count": 252825,
         "rank": 27,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 27,
       "row": {
-        "model_name": "Kling 2.6 Pro",
-        "organization": "kling",
+        "model_name": "PixVerse V5.6",
+        "organization": "pixverse",
         "license": "Proprietary",
-        "rating": 1293.835861503647,
-        "rating_lower": 1286.2140181873904,
-        "rating_upper": 1301.4577048199037,
-        "variance": 15.12250898659115,
-        "vote_count": 208828,
+        "rating": 1298.3602379950369,
+        "rating_lower": 1291.0502900395716,
+        "rating_upper": 1305.6701859505022,
+        "variance": 13.910168403668271,
+        "vote_count": 130368,
         "rank": 28,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 28,
       "row": {
-        "model_name": "Kling 2.5 Turbo (1080p)",
+        "model_name": "Kling 2.6 Pro",
         "organization": "kling",
         "license": "Proprietary",
-        "rating": 1276.2006371343214,
-        "rating_lower": 1263.6464134219577,
-        "rating_upper": 1288.754860846685,
-        "variance": 41.02830210518668,
-        "vote_count": 3801,
+        "rating": 1293.9168707720546,
+        "rating_lower": 1286.2984247635773,
+        "rating_upper": 1301.5353167805322,
+        "variance": 15.109030785757483,
+        "vote_count": 208657,
         "rank": 29,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 29,
       "row": {
-        "model_name": "Seedance 1.0 Pro",
-        "organization": "bytedance",
+        "model_name": "Kling 2.5 Turbo (1080p)",
+        "organization": "kling",
         "license": "Proprietary",
-        "rating": 1273.7767315032038,
-        "rating_lower": 1265.9725718679992,
-        "rating_upper": 1281.5808911384088,
-        "variance": 15.85462983064205,
-        "vote_count": 34021,
+        "rating": 1276.2258999461142,
+        "rating_lower": 1263.6569925409663,
+        "rating_upper": 1288.794807351262,
+        "variance": 41.12433341941603,
+        "vote_count": 3798,
         "rank": 30,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 30,
       "row": {
-        "model_name": "Hailuo 2.3",
-        "organization": "minimax",
+        "model_name": "Seedance 1.0 Pro",
+        "organization": "bytedance",
         "license": "Proprietary",
-        "rating": 1262.6363172753165,
-        "rating_lower": 1257.7762894674222,
-        "rating_upper": 1267.4963450832108,
-        "variance": 6.1486720009243765,
-        "vote_count": 420128,
+        "rating": 1273.917647248568,
+        "rating_lower": 1266.1012492313766,
+        "rating_upper": 1281.7340452657593,
+        "variance": 15.90439487051779,
+        "vote_count": 34020,
         "rank": 31,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 31,
       "row": {
-        "model_name": "Veo 3",
-        "organization": "google",
+        "model_name": "Hailuo 2.3",
+        "organization": "minimax",
         "license": "Proprietary",
-        "rating": 1259.2905585007506,
-        "rating_lower": 1248.903425329021,
-        "rating_upper": 1269.6776916724798,
-        "variance": 28.086344423638316,
-        "vote_count": 26105,
+        "rating": 1262.8244276722953,
+        "rating_lower": 1257.9700976623658,
+        "rating_upper": 1267.678757682225,
+        "variance": 6.134263295589553,
+        "vote_count": 419811,
         "rank": 32,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 32,
       "row": {
-        "model_name": "Veo 3 Fast",
+        "model_name": "Veo 3",
         "organization": "google",
         "license": "Proprietary",
-        "rating": 1259.2315839767111,
-        "rating_lower": 1249.392120977598,
-        "rating_upper": 1269.0710469758242,
-        "variance": 25.20267341911039,
-        "vote_count": 26305,
+        "rating": 1259.4384481838108,
+        "rating_lower": 1249.0421933029131,
+        "rating_upper": 1269.8347030647087,
+        "variance": 28.13569547234202,
+        "vote_count": 26107,
         "rank": 33,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 33,
       "row": {
-        "model_name": "Vidu Q2 Turbo",
-        "organization": "shengshu",
+        "model_name": "Veo 3 Fast",
+        "organization": "google",
         "license": "Proprietary",
-        "rating": 1244.4432527353388,
-        "rating_lower": 1227.6581870406758,
-        "rating_upper": 1261.2283184300013,
-        "variance": 73.34152037668738,
-        "vote_count": 2509,
+        "rating": 1259.3486278734388,
+        "rating_lower": 1249.5022228524258,
+        "rating_upper": 1269.195032894452,
+        "variance": 25.238248374692713,
+        "vote_count": 26302,
         "rank": 34,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 34,
       "row": {
-        "model_name": "P-Video",
-        "organization": "",
+        "model_name": "Vidu Q2 Turbo",
+        "organization": "shengshu",
         "license": "Proprietary",
-        "rating": 1240.507168874076,
-        "rating_lower": 1224.447307974963,
-        "rating_upper": 1256.567029773189,
-        "variance": 67.14093372794645,
-        "vote_count": 24381,
+        "rating": 1244.5848625095218,
+        "rating_lower": 1227.7918140496213,
+        "rating_upper": 1261.3779109694224,
+        "variance": 73.41129756679537,
+        "vote_count": 2509,
         "rank": 35,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 35,
       "row": {
-        "model_name": "Kling 2.1 Master",
-        "organization": "kling",
+        "model_name": "P-Video",
+        "organization": "pruna",
         "license": "Proprietary",
-        "rating": 1236.0012903834272,
-        "rating_lower": 1228.0541335201526,
-        "rating_upper": 1243.948447246702,
-        "variance": 16.440968173149038,
-        "vote_count": 29824,
+        "rating": 1240.4005818738135,
+        "rating_lower": 1224.3460887179892,
+        "rating_upper": 1256.4550750296376,
+        "variance": 67.09605973176429,
+        "vote_count": 24348,
         "rank": 36,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 36,
       "row": {
-        "model_name": "Hailuo 02 Pro",
-        "organization": "minimax",
+        "model_name": "Kling 2.1 Master",
+        "organization": "kling",
         "license": "Proprietary",
-        "rating": 1229.671840355877,
-        "rating_lower": 1218.9695627456274,
-        "rating_upper": 1240.374117966127,
-        "variance": 29.816471135868927,
-        "vote_count": 21743,
+        "rating": 1236.1362345347352,
+        "rating_lower": 1228.1755328176876,
+        "rating_upper": 1244.0969362517828,
+        "variance": 16.49705874404098,
+        "vote_count": 29824,
         "rank": 37,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 37,
       "row": {
-        "model_name": "Kling 2.1 Standard",
-        "organization": "kling",
+        "model_name": "Hailuo 02 Pro",
+        "organization": "minimax",
         "license": "Proprietary",
-        "rating": 1229.6604837450293,
-        "rating_lower": 1221.2510677931423,
-        "rating_upper": 1238.069899696916,
-        "variance": 18.409224191311232,
-        "vote_count": 29957,
+        "rating": 1229.8067782548176,
+        "rating_lower": 1219.094260036826,
+        "rating_upper": 1240.5192964728092,
+        "variance": 29.873558959579317,
+        "vote_count": 21743,
         "rank": 38,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 38,
       "row": {
-        "model_name": "Luma Ray3",
-        "organization": "luma-ai",
+        "model_name": "Kling 2.1 Standard",
+        "organization": "kling",
         "license": "Proprietary",
-        "rating": 1226.9920015453586,
-        "rating_lower": 1207.9930541583676,
-        "rating_upper": 1245.9909489323495,
-        "variance": 93.9643033186104,
-        "vote_count": 1585,
+        "rating": 1229.795421633324,
+        "rating_lower": 1221.3731501235648,
+        "rating_upper": 1238.217693143083,
+        "variance": 18.465551941353894,
+        "vote_count": 29957,
         "rank": 39,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 39,
       "row": {
-        "model_name": "Hailuo 02 Standard",
-        "organization": "minimax",
+        "model_name": "Luma Ray3",
+        "organization": "luma-ai",
         "license": "Proprietary",
-        "rating": 1224.7412992518975,
-        "rating_lower": 1215.1219831163025,
-        "rating_upper": 1234.360615387493,
-        "variance": 24.08752696190606,
-        "vote_count": 21784,
+        "rating": 1227.1286847184929,
+        "rating_lower": 1208.1222317217214,
+        "rating_upper": 1246.1351377152641,
+        "variance": 94.03855992739808,
+        "vote_count": 1585,
         "rank": 40,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 40,
       "row": {
-        "model_name": "Vidu Q2 Pro",
-        "organization": "shengshu",
+        "model_name": "Hailuo 02 Standard",
+        "organization": "minimax",
         "license": "Proprietary",
-        "rating": 1224.243994224576,
-        "rating_lower": 1207.4685387039049,
-        "rating_upper": 1241.0194497452467,
-        "variance": 73.2575620516881,
-        "vote_count": 2614,
+        "rating": 1224.9091188149134,
+        "rating_lower": 1215.2783375451916,
+        "rating_upper": 1234.5399000846353,
+        "variance": 24.144980382339938,
+        "vote_count": 21785,
         "rank": 41,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 41,
       "row": {
-        "model_name": "HunyuanVideo 1.5",
-        "organization": "tencent",
-        "license": "tencent-hunyuan-community",
-        "rating": 1198.6878265964237,
-        "rating_lower": 1183.1313115101689,
-        "rating_upper": 1214.2443416826786,
-        "variance": 62.998244397461086,
-        "vote_count": 5498,
+        "model_name": "Vidu Q2 Pro",
+        "organization": "shengshu",
+        "license": "Proprietary",
+        "rating": 1224.384436017848,
+        "rating_lower": 1207.6020976188036,
+        "rating_upper": 1241.1667744168922,
+        "variance": 73.3176887443883,
+        "vote_count": 2614,
         "rank": 42,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 42,
       "row": {
-        "model_name": "Hailuo 02 Fast",
-        "organization": "minimax",
-        "license": "Proprietary",
-        "rating": 1194.9462845461067,
-        "rating_lower": 1184.250186731464,
-        "rating_upper": 1205.6423823607493,
-        "variance": 29.78204734203827,
-        "vote_count": 22519,
+        "model_name": "HunyuanVideo 1.5",
+        "organization": "tencent",
+        "license": "tencent-hunyuan-community",
+        "rating": 1198.8438805172452,
+        "rating_lower": 1183.2867342414283,
+        "rating_upper": 1214.4010267930619,
+        "variance": 63.00335667881212,
+        "vote_count": 5496,
         "rank": 43,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 43,
       "row": {
-        "model_name": "Seedance 1.0 Lite",
-        "organization": "bytedance",
+        "model_name": "Hailuo 02 Fast",
+        "organization": "minimax",
         "license": "Proprietary",
-        "rating": 1186.2421875822706,
-        "rating_lower": 1178.4104463529943,
-        "rating_upper": 1194.073928811547,
-        "variance": 15.966895272162018,
-        "vote_count": 33744,
+        "rating": 1195.0811986049505,
+        "rating_lower": 1184.3745593540293,
+        "rating_upper": 1205.7878378558714,
+        "variance": 29.840779089400733,
+        "vote_count": 22519,
         "rank": 44,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 44,
       "row": {
-        "model_name": "Wan 2.2 A14B",
-        "organization": "alibaba",
-        "license": "Apache 2.0",
-        "rating": 1171.3359281938488,
-        "rating_lower": 1161.2459517478194,
-        "rating_upper": 1181.425904639878,
-        "variance": 26.502333991707577,
-        "vote_count": 27054,
+        "model_name": "Seedance 1.0 Lite",
+        "organization": "bytedance",
+        "license": "Proprietary",
+        "rating": 1186.392265628931,
+        "rating_lower": 1178.547696544695,
+        "rating_upper": 1194.236834713167,
+        "variance": 16.019243467050895,
+        "vote_count": 33743,
         "rank": 45,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 45,
       "row": {
-        "model_name": "Veo 2",
-        "organization": "google",
-        "license": "Proprietary",
-        "rating": 1166.9581095249443,
-        "rating_lower": 1150.731226282247,
-        "rating_upper": 1183.1849927676417,
-        "variance": 68.54472534071253,
-        "vote_count": 10303,
+        "model_name": "Wan 2.2 A14B",
+        "organization": "alibaba",
+        "license": "Apache 2.0",
+        "rating": 1171.4724846192873,
+        "rating_lower": 1161.3686874472905,
+        "rating_upper": 1181.5762817912841,
+        "variance": 26.574986758390896,
+        "vote_count": 27054,
         "rank": 46,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 46,
       "row": {
-        "model_name": "LTX-2 19B",
-        "organization": "",
-        "license": "ltx-2-community-license-agreement",
-        "rating": 1160.8325686461476,
-        "rating_lower": 1156.0038650943927,
-        "rating_upper": 1165.6612721979022,
-        "variance": 6.069667560959676,
-        "vote_count": 310758,
+        "model_name": "Veo 2",
+        "organization": "google",
+        "license": "Proprietary",
+        "rating": 1167.0912768745902,
+        "rating_lower": 1150.8514045777972,
+        "rating_upper": 1183.3311491713832,
+        "variance": 68.65450458440453,
+        "vote_count": 10303,
         "rank": 47,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 47,
       "row": {
-        "model_name": "Luma Ray2",
-        "organization": "luma-ai",
-        "license": "Proprietary",
-        "rating": 1109.7812601063488,
-        "rating_lower": 1093.475294853557,
-        "rating_upper": 1126.0872253591406,
-        "variance": 69.21446128562431,
-        "vote_count": 9521,
+        "model_name": "LTX-2 19B",
+        "organization": "lightricks",
+        "license": "ltx-2-community-license-agreement",
+        "rating": 1161.1200808731885,
+        "rating_lower": 1156.293167523349,
+        "rating_upper": 1165.9469942230282,
+        "variance": 6.065167837110918,
+        "vote_count": 310422,
         "rank": 48,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 48,
       "row": {
-        "model_name": "Runway Gen-4 Turbo",
-        "organization": "runway",
+        "model_name": "Luma Ray2",
+        "organization": "luma-ai",
         "license": "Proprietary",
-        "rating": 1053.5945244612958,
-        "rating_lower": 1040.137082216711,
-        "rating_upper": 1067.0519667058807,
-        "variance": 47.144264775330946,
-        "vote_count": 6801,
+        "rating": 1109.914226477865,
+        "rating_lower": 1093.5956242734462,
+        "rating_upper": 1126.2328286822835,
+        "variance": 69.32178381595676,
+        "vote_count": 9521,
         "rank": 49,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     },
     {
       "row_idx": 49,
       "row": {
+        "model_name": "Runway Gen-4 Turbo",
+        "organization": "runway",
+        "license": "Proprietary",
+        "rating": 1053.7276818997861,
+        "rating_lower": 1040.257837394445,
+        "rating_upper": 1067.1975264051275,
+        "variance": 47.23120029835167,
+        "vote_count": 6801,
+        "rank": 50,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-11-30"
+      },
+      "truncated_cells": []
+    },
+    {
+      "row_idx": 50,
+      "row": {
         "model_name": "Pika 2.2",
         "organization": "pika",
         "license": "Proprietary",
-        "rating": 998.2621645133744,
-        "rating_lower": 984.5242796401093,
-        "rating_upper": 1012.0000493866397,
-        "variance": 49.129637879857945,
+        "rating": 998.395362257897,
+        "rating_lower": 984.6450570599959,
+        "rating_upper": 1012.145667455798,
+        "variance": 49.21851355451066,
         "vote_count": 8635,
-        "rank": 50,
+        "rank": 51,
         "category": "overall",
-        "leaderboard_publish_date": "2026-11-09"
+        "leaderboard_publish_date": "2026-11-30"
       },
       "truncated_cells": []
     }
   ],
-  "num_rows_total": 50,
+  "num_rows_total": 51,
   "num_rows_per_page": 100,
   "partial": false
 }
